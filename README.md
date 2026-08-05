@@ -134,5 +134,4 @@ Also — a subtle bug I hit while building `predict.py`: one-hot encoding a sing
 - Add SHAP values for individual prediction explanations, not just overall feature importance
 - Deploy the Streamlit app so it's live instead of just running locally
 
----
-Made as a BTech mini project 🙂
+
